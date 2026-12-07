@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dm": {
+      "type": "http",
+      "url": "${user_config.server}/mcp",
+      "oauth": {
+        "clientId": "pandnd"
+      }
+    }
+  }
+}

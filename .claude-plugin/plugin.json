@@ -1,0 +1,18 @@
+{
+  "name": "pandnd",
+  "description": "Движок D&D 5e на сервере: Claude ведёт кампанию как мастер, движок и кампании — на сервере PANDnD, вход логином и паролем. Старт сессии — /pandnd:play.",
+  "author": {
+    "name": "PANDnD"
+  },
+  "repository": "https://github.com/PANDnD/PANDnD-Claude",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "userConfig": {
+    "server": {
+      "type": "string",
+      "title": "Адрес сервера PANDnD",
+      "description": "Адрес сервера PANDnD, без / на конце. Оставьте как есть, если владелец сервера не дал другой.",
+      "default": "https://dm.pandnd.ru",
+      "required": true
+    }
+  }
+}

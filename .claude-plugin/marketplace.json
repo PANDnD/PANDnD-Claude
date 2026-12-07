@@ -1,0 +1,14 @@
+{
+  "name": "pandnd",
+  "description": "Движок D&D 5e для Claude Code на сервере PANDnD",
+  "owner": {
+    "name": "PANDnD"
+  },
+  "plugins": [
+    {
+      "name": "pandnd",
+      "source": "./",
+      "description": "Движок D&D 5e на сервере: Claude ведёт кампанию как мастер, движок и кампании — на сервере PANDnD, вход логином и паролем."
+    }
+  ]
+}
